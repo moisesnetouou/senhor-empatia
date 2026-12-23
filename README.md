@@ -27,7 +27,7 @@ O tema da jam era "Você é o vilão". No fim do túnel, o jogador descobre como
 
 Quando entrei na NoNeJam2, o prêmio não era o foco. Eu queria colocar em prática o que estava aprendendo no curso, conhecer os outros alunos, trocar ideias e ter contato com o desenvolvimento de software. Estava no início da carreira, ainda descobrindo como era essa área, e este foi um dos meus primeiros contatos com programação de jogos.
 
-**Programação primeiro, arte depois.** Meu foco foi o código: usar no GameMaker a lógica que eu já tinha aprendido na faculdade, junto com o conteúdo do curso. O jogo foi feito quase todo com placeholders. Só nos últimos momentos antes de publicar eu os substituí por sprites que desenhei na minha mesa digitalizadora, enquanto praticava os primeiros conceitos de pixel art. Na época achei que o personagem deixou a desejar, mas gostei do resultado dos monstros.
+**Programação primeiro, arte depois.** Meu foco foi o código: usar no GameMaker a lógica que eu já tinha aprendido na faculdade, junto com o conteúdo do curso. O jogo foi feito quase todo com placeholders. Só nos últimos momentos antes de publicar eu os substituí por sprites que desenhei na minha mesa digitalizadora, enquanto praticava os primeiros conceitos de pixel art. Na época achei que o personagem deixou a desejar, mas gostei do resultado dos monstros. Os cenários também são meus, e os sons eu criei em programas de áudio.
 
 **O que ficou.** Foi uma ótima experiência. Conheci outros participantes, gente que já estava há mais tempo na comunidade, e o professor do curso. Até então, eu só aparecia nos comentários das aulas, quando precisava de ajuda com algum ponto que tinha mudado nas atualizações do GameMaker.
 
